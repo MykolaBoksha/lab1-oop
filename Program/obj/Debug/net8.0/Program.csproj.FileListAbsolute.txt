@@ -1,0 +1,14 @@
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\bin\Debug\net8.0\Program.exe
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\bin\Debug\net8.0\Program.deps.json
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\bin\Debug\net8.0\Program.runtimeconfig.json
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\bin\Debug\net8.0\Program.dll
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\bin\Debug\net8.0\Program.pdb
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\obj\Debug\net8.0\Program.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\obj\Debug\net8.0\Program.AssemblyInfoInputs.cache
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\obj\Debug\net8.0\Program.AssemblyInfo.cs
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\obj\Debug\net8.0\Program.csproj.CoreCompileInputs.cache
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\obj\Debug\net8.0\Program.dll
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\obj\Debug\net8.0\refint\Program.dll
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\obj\Debug\net8.0\Program.pdb
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\obj\Debug\net8.0\Program.genruntimeconfig.cache
+C:\Users\kolia\Рабочий стол\lab1 oop\Program\obj\Debug\net8.0\ref\Program.dll

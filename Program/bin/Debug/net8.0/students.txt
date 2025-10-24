@@ -1,0 +1,10 @@
+Student MariaIvanova
+{ "firstname": "Maria", "lastname": "Ivanova", "course": "1", "gender": "female", "residence": "3.215", "studentId": "AB123456" };
+Student PetroPetrenko
+{ "firstname": "Petro", "lastname": "Petrenko", "course": "2", "gender": "male", "residence": "home", "studentId": "CD654321" };
+Student OlenaShevchenko
+{ "firstname": "Olena", "lastname": "Shevchenko", "course": "1", "gender": "female", "residence": "2.114", "studentId": "EF987654" };
+Student AndriyKoval
+{ "firstname": "Andriy", "lastname": "Koval", "course": "1", "gender": "male", "residence": "home", "studentId": "GH123789" };
+Student IrynaBondar
+{ "firstname": "Iryna", "lastname": "Bondar", "course": "1", "gender": "female", "residence": "5.301", "studentId": "IJ321456" };
